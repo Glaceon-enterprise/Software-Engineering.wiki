@@ -1,0 +1,39 @@
+Here on Github you will find the development of our APP and the software team, the brains behind it. Even so, here's a quick resume of Us.
+
+## Who are we?
+An organization seeking solutions and efficient ways to implement them. For you.
+Because time matters.
+
+## What we do?
+The company focus is the repairing of refrigerators. They can be either industrial, medical related or for general use.
+For the first two types we offer a exclusive an fast emergency service.
+we know that a malfunction in those equipment can cause huge loss to you, your
+company and many others, even us. If that happens, contact us through our app and schedule a repair so we can send a technician right away.
+
+
+## Meet our Team
+Our team of developer is currently made of two members:
+
+### Ivan Guimaraes
+A 25 years old guy, who is Programming Enthusiast and an Electrical Engineer Student at FEI.
+He knows C#, C++ very well, but prefers to use Python for the simplicity and to avoiding typing too much.
+Has and excellent English proficiency, and handles all media related and communication of the APP.
+Likes a difficult problem and challenge. Can always find a different approach to a problem and solve them.
+Hopes to integrate the app with Ubuntu and Redhat system's in the future.
+Currently one of the head developers of the APP.
+He's a colleague of Bruno always buzzing him about Assembly language and asking what to do next.
+
+### Bruno Meceni
+A 21 years old, prodigy programmer and enrolled at FEI, coursing Electrical Engineer course.
+He knows a lot of languages including Java, C++ and VHDL Assembly, but his true calling is Python, which makes him an expert _(trust me)_.
+He Knows English a little of Spanish.
+He is one of the head developer _(excluding the other one)_, and currently the lead programmer and prototype development.
+He's a colleague of Ivan, a bit lazy, but, if he puts his mind to it, he becomes God himself, an can solve any problem that may come in development.
+
+## What we hope for the future of the APP
+We hope to integrate our app with Google Play Store and Apple Store as well, expanding the service to become one of the Top well known apps in the sector.
+If you wish to contact us you can do so using the link in the Home page.
+
+
+
+
