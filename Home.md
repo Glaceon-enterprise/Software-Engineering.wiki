@@ -1,4 +1,4 @@
-Here on Github you will find the development of our APP and the software team, the brains behind it. Even so, here's a quick resume of Us.
+Here on Github you will find the development of our APP and the software team (the brains behind) it. Even so, here's a quick resume of Us.
 
 ## Who are we?
 An organization seeking solutions and efficient ways to implement them. For you.
@@ -6,16 +6,16 @@ Because time matters.
 
 ## What we do?
 The company focus is the repairing of refrigerators. They can be either industrial, medical related or for general use.
-For the first two types we offer a exclusive an fast emergency service.
+For the first two types we offer an exclusive fast emergency service.
 we know that a malfunction in those equipment can cause huge loss to you, your
 company and many others, even us. If that happens, contact us through our app and schedule a repair so we can send a technician right away.
 
 
 ## Meet our Team
-Our team of developer is currently made of two members:
+Our team of developers is currently made of two members:
 
 ### Ivan Guimaraes
-A 25 years old guy, who is Programming Enthusiast and an Electrical Engineer Student at FEI.
+A 25 years old guy, who is a programming enthusiast and an Electrical Engineer Student at FEI.
 He knows C#, C++ very well, but prefers to use Python for the simplicity and to avoiding typing too much.
 Has and excellent English proficiency, and handles all media related and communication of the APP.
 Likes a difficult problem and challenge. Can always find a different approach to a problem and solve them.
