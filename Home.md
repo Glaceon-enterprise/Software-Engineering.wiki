@@ -12,7 +12,7 @@ company and many others, even us. If that happens, contact us through our app an
 
 
 ## Meet our Team
-Our team of developers is currently made of two members:
+Our team of developers is currently made of three members:
 
 ### Ivan Guimaraes
 A 25 years old guy, who is a programming enthusiast and an Electrical Engineer Student at FEI.
@@ -29,6 +29,11 @@ He knows a lot of languages including Java, C++ and VHDL Assembly, but his true 
 He Knows English a little of Spanish.
 He is one of the head developers _(excluding the other one)_, and currently the lead programmer of prototype development.
 He's a colleague of Ivan, a bit lazy, but, if he puts his mind to it, he becomes God himself, an can solve any problem that may come in development.
+
+### David Matano
+An Electrical engineering student at FEI and passionate about programming. His first contact with programming languages ​​was with C ++, not long after, he ventured into the world of web development studying technologies such as HTML, CSS, PHP, javascript and wordpress.
+He then started a side project to learn C# for development of games, Windows applications and mobile applications with Xamarim and React Native. Today he seeks to dive into languages ​​such as Java, C, C++, C# and Python. He is currently doing an internship at a software company responsible for the development credit card payment machines such as Rede, Getnet, Cielo and TEF systems.
+He's fairly new to the company and the last, but not least, member of our team.
 
 ## What we hope for the future of the APP
 We hope to integrate our app with Google Play Store and Apple Store as well, expanding the service to become one of the Top well known apps in the sector.
