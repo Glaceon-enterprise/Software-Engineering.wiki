@@ -7,7 +7,7 @@ Because time matters.
 ## What we do?
 The company focus is the repairing of refrigerators. They can be either industrial, medical related or for general use.
 For the first two types we offer an exclusive fast emergency service.
-we know that a malfunction in those equipment can cause huge loss to you, your
+We know that a malfunction in those equipment can cause a huge loss to you, your
 company and many others, even us. If that happens, contact us through our app and schedule a repair so we can send a technician right away.
 
 
