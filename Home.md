@@ -27,7 +27,7 @@ He's a colleague of Bruno always buzzing him about Assembly language and asking 
 A 21 years old, prodigy programmer and enrolled at FEI, coursing Electrical Engineer course.
 He knows a lot of languages including Java, C++ and VHDL Assembly, but his true calling is Python, which makes him an expert _(trust me)_.
 He Knows English a little of Spanish.
-He is one of the head developer _(excluding the other one)_, and currently the lead programmer and prototype development.
+He is one of the head developers _(excluding the other one)_, and currently the lead programmer of prototype development.
 He's a colleague of Ivan, a bit lazy, but, if he puts his mind to it, he becomes God himself, an can solve any problem that may come in development.
 
 ## What we hope for the future of the APP
