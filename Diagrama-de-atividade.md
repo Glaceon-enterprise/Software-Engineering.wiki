@@ -1,1 +1,0 @@
-![Diagrama de atividades](https://ibb.co/mzNHLHD)
