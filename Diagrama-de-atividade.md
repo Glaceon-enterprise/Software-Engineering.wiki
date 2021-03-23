@@ -1,1 +1,0 @@
-file:///C:/Users/Desktop/Downloads/WhatsApp%20Image%202021-03-17%20at%2019.23.53%20(1).jpeg
