@@ -1,0 +1,1 @@
+![](https://github.com/Glaceon-enterprise/Software-Engineering/blob/main/Images/diagrama%20de%20uso.PNG)
