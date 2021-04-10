@@ -1,7 +1,7 @@
-Diagramas
+**_Diagramas_**
 
-[ •	Diagrama de atividades](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-atividade)
+[ •	**_Diagrama de atividades_**](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-atividade)
 
-[•	Diagrama de casos de uso](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-casos-de-uso)
+[•	**_Diagrama de casos de uso_**](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-casos-de-uso)
 
 
