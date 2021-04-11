@@ -1,0 +1,24 @@
+**Caso de uso - Solicita reparo**
+
+||Solicita reparo|
+|Identificador| UC003|
+|Nome 	|Solicita reparo|
+|Atores	|Principal: Cliente <br />Secundario: Tecnico|
+|Sumário	|Possiblita que o cliente solicite o reparo do equipamento|
+|Complexidade	|Média|
+|Regras de Negócio	|Nâo se aplica|
+|Pré-condições	|Cliente deve estar logado e cadastrado no sistema|
+|Pós-condição	|Cliente recebe confirmação do pedido. Tecnico recebe pedido.|
+|Pontos de Inclusão	|Nâo se aplica|
+|Pontos de Extensão	|Nâo se aplica|
+
+
+**Fluxo Principal**
+
+|1-	Cliente solicita serviço|	2-	Sistema pede data e descrição do pedido|
+|3-	Cliente informa data e descrição do pedido<br />4-	Cliente confirma pedido|5-	Sistema retorna confirmação do pedido e encaminha pedido para tecnico| 
+
+**Fluxo alternativo**
+
+|6- Cliente nao confirma pedido|7- Sistema cancela pedido|
+
