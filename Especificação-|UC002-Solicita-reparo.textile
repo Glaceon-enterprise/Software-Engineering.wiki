@@ -1,6 +1,5 @@
 **Caso de uso - Solicita reparo**
 
-||Solicita reparo|
 |Identificador| UC002|
 |Nome 	|Solicita reparo|
 |Atores	|Principal: Cliente <br />Secundario: Tecnico|
