@@ -12,4 +12,6 @@
 
 _**Especificações de Casos de Uso**_
 
+[• _**Especificação |UC003 Solicita reparo**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Especificação-%7CUC003-Solicita-reparo)
+
 
