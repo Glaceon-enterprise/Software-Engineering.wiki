@@ -15,6 +15,7 @@
 
 **Fluxo Principal**
 
+|Ações do Ator|Ações do Sistema|
 |1-	Cliente solicita serviço|	2-	Sistema pede data e descrição do pedido|
 |3-	Cliente informa data e descrição do pedido<br />4-	Cliente confirma pedido|5-	Sistema retorna confirmação do pedido e encaminha pedido para tecnico| 
 
