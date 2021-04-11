@@ -1,7 +1,7 @@
 **Caso de uso - Solicita reparo**
 
 ||Solicita reparo|
-|Identificador| UC003|
+|Identificador| UC002|
 |Nome 	|Solicita reparo|
 |Atores	|Principal: Cliente <br />Secundario: Tecnico|
 |Sumário	|Possiblita que o cliente solicite o reparo do equipamento|
