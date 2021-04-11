@@ -1,0 +1,27 @@
+Caso de Uso – Aceita ou Recusa Pedido
+
+|Identificador|	UC006|
+|Nome|	Aceita ou Recusa Pedido|
+|Atores|	Principal: Técnico<br />Secundario: cliente|
+|Sumário|	Ator responde a solicitação aceitando-a ou recusando-a.|
+|Complexidade|	Média|
+|Regras de Negócio|	Não se Aplica|
+|Pré-condições|	Solicitação do serviço pelo cliente e cadastro do técnico no sistema|
+|Pós-condição|	Cliente recebe confirmação do pedido pelo técnico|
+|Pontos de Inclusão|	Não se Aplica|
+|Pontos de Extensão|	Não se Aplica|
+
+Fluxo Principal
+
+|Ações do Ator| Ações do Sistema|
+||1- Sistema envia serviço para tecnico|
+|2-Recebe solicitação de serviço<br />3-Tecnico aceita pedido|4- Sistema envia para o cliente dados do tecnico|
+
+
+
+
+
+Fluxo Alternativo
+
+|Acões do Ator| Ações do Sistema|
+|3- Tecnico recusa pedido|4- Sistema envia pedido para novo tecnico|
