@@ -20,5 +20,5 @@
 
 **Fluxo alternativo**
 
-|6- Cliente nao confirma pedido|7- Sistema cancela pedido|
+|4- Cliente nao confirma pedido|5- Sistema cancela pedido|
 
