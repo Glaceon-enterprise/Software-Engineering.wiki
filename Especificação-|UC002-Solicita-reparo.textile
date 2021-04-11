@@ -21,5 +21,6 @@
 
 **Fluxo alternativo**
 
+|Ações do Ator|Ações do Sistema|
 |4- Cliente nao confirma pedido|5- Sistema cancela pedido|
 
