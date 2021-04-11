@@ -4,7 +4,7 @@
 |Nome|	Libera reparo|
 |Atores|	Principal: Tecnico|
 |Sumário|	Sistema libera tecnico para reparo|
-|Complexidade|	Média|
+|Complexidade|	Baixa|
 |Pré-condições|	Pagamento realizado pelo cliente|
 |Pós-condição|	Informa Tecnico e Cliente sobre a autorização do reparo|
 |Pontos de Inclusão|	Não se Aplica|
