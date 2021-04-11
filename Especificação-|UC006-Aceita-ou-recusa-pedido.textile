@@ -1,4 +1,4 @@
-Caso de Uso – Aceita ou Recusa Pedido
+**Caso de Uso – Aceita ou Recusa Pedido**
 
 |Identificador|	UC006|
 |Nome|	Aceita ou Recusa Pedido|
@@ -11,7 +11,7 @@ Caso de Uso – Aceita ou Recusa Pedido
 |Pontos de Inclusão|	Não se Aplica|
 |Pontos de Extensão|	Não se Aplica|
 
-Fluxo Principal
+**Fluxo Principal**
 
 |Ações do Ator| Ações do Sistema|
 ||1- Sistema envia serviço para tecnico|
@@ -21,7 +21,7 @@ Fluxo Principal
 
 
 
-Fluxo Alternativo
+**Fluxo Alternativo**
 
 |Acões do Ator| Ações do Sistema|
 |3- Tecnico recusa pedido|4- Sistema envia pedido para novo tecnico|
