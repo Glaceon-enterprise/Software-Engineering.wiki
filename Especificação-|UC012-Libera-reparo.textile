@@ -1,0 +1,17 @@
+**Caso de Uso – Libera reparo**
+
+|Identificador|	UC012|
+|Nome|	Libera reparo|
+|Atores|	Principal: Tecnico|
+|Sumário|	Sistema libera tecnico para reparo|
+|Complexidade|	Média|
+|Pré-condições|	Pagamento realizado pelo cliente|
+|Pós-condição|	Informa Tecnico e Cliente sobre a autorização do reparo|
+|Pontos de Inclusão|	Não se Aplica|
+|Pontos de Extensão|	Não se Aplica|
+
+**Fluxo Principal**
+
+|Ações do Ator|	Ações do Sistema|
+||	1-	Verifica pagamento realizado pelo cliente<br />2- Envia autorização do reparo para o tecnico e o cliente|
+|3- Tecnico envia confirmação de finalização do serviço	|4- Envia formulario de avaliação de serviço para o cliente|
