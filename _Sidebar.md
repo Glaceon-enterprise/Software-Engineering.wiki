@@ -16,4 +16,7 @@ _**Especificações de Casos de Uso**_
 
 [• _**Especificação |UC006 Aceita ou recusa pedido**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Especificação-%7CUC006-Aceita-ou-recusa-pedido)
 
+[• _**Especificação |UC012 Libera reparo**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Especificação-%7CUC012-Libera-reparo)
+
+
 
