@@ -1,0 +1,1 @@
+![](https://github.com/Glaceon-enterprise/Software-Engineering/blob/main/Images/Diagrama%20de%20classes.PNG)
