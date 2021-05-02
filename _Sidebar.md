@@ -10,6 +10,8 @@
 
 [•	**_Diagrama de casos de uso_**](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-casos-de-uso)
 
+[•	**_Diagrama de Classes_**](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Classes)
+
 _**Especificações de Casos de Uso**_
 
 [• _**Especificação |UC002 Solicita reparo**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Especificação-%7CUC002-Solicita-reparo)
