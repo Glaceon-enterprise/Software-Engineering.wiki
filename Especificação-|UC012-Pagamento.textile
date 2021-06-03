@@ -1,0 +1,19 @@
+**Caso de Uso – Pagamento**
+
+|Identificador|	UC012|
+|Nome|	Libera reparo|
+|Atores|	Principal: Cliente|
+|Sumário|	Cliente realiza pagamento do pedido|
+|Complexidade|	Baixa|
+|Pré-condições|	cliente cadastrado no sistema|
+|Pós-condição|	Cliente recebe confirmação do pagamento|
+|Pontos de Inclusão|	Não se Aplica|
+|Pontos de Extensão|	Não se Aplica|
+
+**Fluxo Principal**
+
+|Ações do Ator|	Ações do Sistema|
+|1- Cliente solicita lista de pedidos|	2- Sistema retorna lista de pedidos|
+|3- Cliente seleciona pedido | 4- Sistema retorna informações do pedido|
+|5- Cliente realiza pagamento do pedido | 6- Sistema verifica pagamento e retorna confirmação|
+
