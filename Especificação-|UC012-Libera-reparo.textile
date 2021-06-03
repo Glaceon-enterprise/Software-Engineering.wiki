@@ -2,10 +2,10 @@
 
 |Identificador|	UC012|
 |Nome|	Libera reparo|
-|Atores|	Principal: Tecnico|
+|Atores|	Principal: Tecnico <br /> Secundario: Cliente|
 |Sumário|	Sistema libera tecnico para reparo|
 |Complexidade|	Baixa|
-|Pré-condições|	Pagamento realizado pelo cliente|
+|Pré-condições|	Tecnico e cliente cadastrado no sistema|
 |Pós-condição|	Informa Tecnico e Cliente sobre a autorização do reparo|
 |Pontos de Inclusão|	Não se Aplica|
 |Pontos de Extensão|	Não se Aplica|
@@ -13,5 +13,7 @@
 **Fluxo Principal**
 
 |Ações do Ator|	Ações do Sistema|
-||	1-	Verifica pagamento realizado pelo cliente<br />2- Envia autorização do reparo para o tecnico e o cliente|
-|3- Tecnico envia confirmação de finalização do serviço	|4- Envia formulario de avaliação de serviço para o cliente|
+|1- Cliente solicita lista de pedidos|	2- Sistema retorna lista de pedidos|
+|3- Cliente seleciona pedido | 4- Sistema retorna informações do pedido|
+|5- Cliente realiza pagamento do pedido | 6- Sistema verifica pagamento e retorna confirmação<br />7- Sistema envia para o tecnico a liberação do reparo|
+|8- Tecnico envia confirmação de finalização do serviço	|4- Envia formulario de avaliação de serviço para o cliente|
