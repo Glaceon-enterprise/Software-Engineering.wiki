@@ -14,8 +14,9 @@
 **Fluxo Principal**
 
 |Ações do Ator| Ações do Sistema|
-||1- Sistema envia serviço para tecnico|
-|2-Tecnico aceita pedido|3- Sistema envia para o cliente dados do tecnico|
+|1-Tecnico solicita todos os pedidos|2- Sistema fornece todos os pedidos|
+|2-Tecnico seleciona pedido|3- Sistema retorna informações do pedido|
+|4-Tecnico aceita pedido| 5-Sistema envia para o cliente dados do tecnico|
 
 
 
@@ -24,4 +25,4 @@
 **Fluxo Alternativo**
 
 |Acões do Ator| Ações do Sistema|
-|2- Tecnico recusa pedido|3- Sistema envia pedido para novo tecnico|
+|4- Tecnico recusa pedido|5- Sistema envia pedido para novo tecnico|
