@@ -16,4 +16,4 @@
 |1- Cliente solicita lista de pedidos|	2- Sistema retorna lista de pedidos|
 |3- Cliente seleciona pedido | 4- Sistema retorna informações do pedido|
 |5- Cliente realiza pagamento do pedido | 6- Sistema verifica pagamento e retorna confirmação<br />7- Sistema envia para o tecnico a liberação do reparo|
-|8- Tecnico envia confirmação de finalização do serviço	|4- Envia formulario de avaliação de serviço para o cliente|
+|8- Tecnico envia confirmação de finalização do serviço	|9- Envia formulario de avaliação de serviço para o cliente|
