@@ -16,7 +16,6 @@
 |Ações do Ator| Ações do Sistema|
 |1-Cliente solicita sua lista de pedidos|2- Sistema fornece lista de pedidos do cliente|
 |2-Cliente seleciona pedido|3- Sistema retorna informações do pedido|
-|4-Cliente solicita pagamento| 5-Sistema solicita informações do pagamento|
-|6-Cliente realiza pagamento| |
+|6-Cliente realiza pagamento| 7-Sistema informa que pagamento foi registrado|
 
 
