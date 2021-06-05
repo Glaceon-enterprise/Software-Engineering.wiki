@@ -2,7 +2,7 @@ Ivan Guimaraes 11.117.624-4
 
 **Caso de Uso – Pagamento**
 
-|Identificador|	UC006|
+|Identificador|	UC012|
 |Nome|	Pagamento|
 |Atores|	Principal: Cliente|
 |Sumário|	Ator realiza o pagamento do reparo|
