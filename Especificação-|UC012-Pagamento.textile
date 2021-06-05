@@ -1,3 +1,5 @@
+Ivan Guimaraes 11.117.624-4
+
 **Caso de Uso – Pagamento**
 
 |Identificador|	UC006|
