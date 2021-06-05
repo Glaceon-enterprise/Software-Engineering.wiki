@@ -20,5 +20,22 @@ _**Especificações de Casos de Uso**_
 
 [• _**Especificação |UC012 Pagamento**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Especificação-%7CUC012-Pagamento)
 
+_**Diagramas de Sequencia**_
 
+[• _**Sequencia |UC002 Solicita reparo**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Sequencia-%7C-UC002-Solicita-Reparo)
 
+[• _**Sequencia |UC006 Aceita ou recusa pedido**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Sequencia-%7C-UC006-Aceita-ou-Recusa-pedido)
+
+[• _**Sequencia |UC012 Pagamento**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Sequencia-%7C-UC012-Pagamento)
+
+_**Diagramas de componente**_
+
+[• _**Componente |UC002 Solicita reparo**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Componentes-%7C-UC002-Solicita-Reparo)
+
+[• _**Componente |UC006 Aceita ou recusa pedido**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Componentes-%7C-UC006-Aceita-ou-Recusa-pedido)
+
+[• _**Componente |UC012 Pagamento**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Componentes-%7C-UC012-Pagamento)
+
+_**Diagrama de Pacote**_
+
+[• _**Pacote**_](https://github.com/Glaceon-enterprise/Software-Engineering/wiki/Diagrama-de-Pacote)
