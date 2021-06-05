@@ -4,7 +4,7 @@ Bruno Meceni Campello 11.117.486-8
 
 |Identificador| UC002|
 |Nome 	|Solicita reparo|
-|Atores	|Principal: Cliente <br />Secundario: Tecnico|
+|Atores	|Principal: Cliente|
 |Sumário	|Possiblita que o cliente solicite o reparo do equipamento|
 |Complexidade	|Média|
 |Regras de Negócio	|Nâo se aplica|
@@ -18,10 +18,10 @@ Bruno Meceni Campello 11.117.486-8
 
 |Ações do Ator|Ações do Sistema|
 |1-Cliente entra com dados do pedido|2- Sistema verifica se há campos não preenchidos|
-|3-Cliente confirma pedido|5-Sistema retorna que pedido foi registrado| 
+|3-Cliente confirma pedido|4-Sistema retorna que pedido foi registrado| 
 
 **Fluxo alternativo**
 
 |Ações do Ator|Ações do Sistema|
-|3- Cliente nao confirma pedido|5- Sistema cancela pedido|
+|3- Cliente nao confirma pedido|4- Sistema cancela pedido|
 
