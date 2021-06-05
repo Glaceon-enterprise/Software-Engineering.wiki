@@ -1,3 +1,6 @@
+David Mascarenhas Matano 11.217.127-7
+
+
 **Caso de Uso – Aceita ou Recusa Pedido**
 
 |Identificador|	UC006|
@@ -14,10 +17,10 @@
 **Fluxo Principal**
 
 |Ações do Ator| Ações do Sistema|
-|1-Tecnico solicita todos os pedidos|2- Sistema fornece todos os pedidos|
+|1-Tecnico solicita todos os pedidos dele em aberto|2- Sistema fornece todos os pedidos abertos do tecnico|
 |2-Tecnico seleciona pedido|3- Sistema retorna informações do pedido|
-|4-Tecnico aceita pedido| 5-Sistema solicita horario|
-|6-Tecnico informa horario| 7-Sitema confirma ação|
+|4-Tecnico aceita pedido| 5-Sistema fornece conjunto de horarios disponiveis|
+|6-Tecnico seleciona horario| 7-Sistema exibe confirmação|
 
 
 
