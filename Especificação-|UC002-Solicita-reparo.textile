@@ -15,11 +15,11 @@
 **Fluxo Principal**
 
 |Ações do Ator|Ações do Sistema|
-|1-	Cliente solicita serviço|	2-	Sistema pede data e descrição do pedido|
-|3-	Cliente informa data e descrição do pedido<br />4-	Cliente confirma pedido|5-	Sistema retorna confirmação do pedido e encaminha pedido para tecnico| 
+|1-Cliente entra com dados do pedido|2- Sistema verifica se há campos não preenchidos|
+|3-Cliente confirma pedido|5-Sistema retorna que pedido foi registrado| 
 
 **Fluxo alternativo**
 
 |Ações do Ator|Ações do Sistema|
-|4- Cliente nao confirma pedido|5- Sistema cancela pedido|
+|3- Cliente nao confirma pedido|5- Sistema cancela pedido|
 
