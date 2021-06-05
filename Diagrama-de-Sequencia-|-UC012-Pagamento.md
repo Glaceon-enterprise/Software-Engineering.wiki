@@ -1,0 +1,1 @@
+![](https://github.com/Glaceon-enterprise/Software-Engineering/blob/main/Images/sequencia%20pagamento.PNG)
