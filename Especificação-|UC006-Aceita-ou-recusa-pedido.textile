@@ -10,7 +10,7 @@ David Mascarenhas Matano 11.217.127-7
 |Complexidade|	Média|
 |Regras de Negócio|	Não se Aplica|
 |Pré-condições|	Solicitação do serviço pelo cliente e cadastro do técnico no sistema|
-|Pós-condição|	Cliente recebe confirmação do pedido pelo técnico|
+|Pós-condição|	Tecnico recebe confirmação|
 |Pontos de Inclusão|	Não se Aplica|
 |Pontos de Extensão|	Não se Aplica|
 
