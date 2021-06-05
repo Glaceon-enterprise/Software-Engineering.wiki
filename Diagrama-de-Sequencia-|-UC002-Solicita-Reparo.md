@@ -1,0 +1,1 @@
+![](https://github.com/Glaceon-enterprise/Software-Engineering/blob/main/Images/Sequencia%20solicita%20reparo.PNG)
