@@ -1,0 +1,1 @@
+![](https://github.com/Glaceon-enterprise/Software-Engineering/blob/main/Images/Sequence-%20Aceita%20ou%20recusa%20pedido.jpg)
